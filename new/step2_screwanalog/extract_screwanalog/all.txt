@@ -1,0 +1,48 @@
+*Element, Type=C3D10, Elset=screwhead0
+*Element, Type=C3D15, Elset=screwhead0
+*Element, Type=C3D10, Elset=screwshaft0
+*Element, Type=C3D10, Elset=loweranalog0
+
+*Nset, Nset=Internal-1_threads0
+*Nset, Nset=Internal-1_headinterface0
+*Nset, Nset=Internal-1_shankcontact0
+*Nset, Nset=Internal-1_headcontact0
+
+*Nset, Nset=Internal-1_analogmount0
+*Nset, Nset=Internal-1_analogthread0
+*Nset, Nset=Internal-1_analogbase0
+
+*Elset, Elset=Internal-1_threads0_S1
+*Elset, Elset=Internal-1_threads0_S2
+*Elset, Elset=Internal-1_threads0_S3
+*Elset, Elset=Internal-1_threads0_S4
+
+*Elset, Elset=Internal-1_headinterface0_S1
+*Elset, Elset=Internal-1_headinterface0_S2
+*Elset, Elset=Internal-1_headinterface0_S3
+*Elset, Elset=Internal-1_headinterface0_S4
+
+*Elset, Elset=Internal-1_shankcontact0_S1
+*Elset, Elset=Internal-1_shankcontact0_S2
+*Elset, Elset=Internal-1_shankcontact0_S3
+*Elset, Elset=Internal-1_shankcontact0_S4
+
+*Elset, Elset=Internal-1_headcontact0_S1
+*Elset, Elset=Internal-1_headcontact0_S2
+*Elset, Elset=Internal-1_headcontact0_S3
+*Elset, Elset=Internal-1_headcontact0_S4
+
+*Elset, Elset=Internal-1_analogmount0_S1
+*Elset, Elset=Internal-1_analogmount0_S2
+*Elset, Elset=Internal-1_analogmount0_S3
+*Elset, Elset=Internal-1_analogmount0_S4
+
+*Elset, Elset=Internal-1_analogthread0_S1
+*Elset, Elset=Internal-1_analogthread0_S2
+*Elset, Elset=Internal-1_analogthread0_S3
+*Elset, Elset=Internal-1_analogthread0_S4
+
+*Elset, Elset=Internal-1_analogbase0_S1
+*Elset, Elset=Internal-1_analogbase0_S2
+*Elset, Elset=Internal-1_analogbase0_S3
+*Elset, Elset=Internal-1_analogbase0_S4

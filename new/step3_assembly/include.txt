@@ -1,0 +1,40 @@
+*Node
+*Element, Type=C3D10, Elset=analog0
+*Element, Type=C3D10, Elset=screwhead0
+*Element, Type=C3D15, Elset=screwhead0
+*Element, Type=C3D10, Elset=screwshaft0
+*Nset, Nset=threads0
+*Nset, Nset=headinterface0
+*Nset, Nset=shankcontact0
+*Nset, Nset=headcontact0
+*Nset, Nset=analogmount0
+*Nset, Nset=analogthread0
+*Nset, Nset=analogbase0
+*Nset, Nset=Node_Set-1
+*Elset, Elset=screwhead0
+*Elset, Elset=screwshaft0
+*Elset, Elset=analog0
+*Elset, Elset=threads0_S3
+*Elset, Elset=threads0_S2
+*Elset, Elset=threads0_S4
+*Elset, Elset=threads0_S1
+*Elset, Elset=headinterface0_S2
+*Elset, Elset=headinterface0_S4
+*Elset, Elset=headinterface0_S3
+*Elset, Elset=headinterface0_S1
+*Elset, Elset=shankcontact0_S2
+*Elset, Elset=shankcontact0_S3
+*Elset, Elset=shankcontact0_S1
+*Elset, Elset=shankcontact0_S4
+*Elset, Elset=headcontact0_S2
+*Elset, Elset=analogmount0_S3
+*Elset, Elset=analogmount0_S4
+*Elset, Elset=analogmount0_S1
+*Elset, Elset=analogmount0_S2
+*Elset, Elset=analogthread0_S4
+*Elset, Elset=analogthread0_S1
+*Elset, Elset=analogthread0_S2
+*Elset, Elset=analogbase0_S2
+*Elset, Elset=analogbase0_S4
+*Elset, Elset=analogbase0_S3
+*Elset, Elset=analogbase0_S1

@@ -1,0 +1,1581 @@
+SECTIONS IN GOLD STANDARD MISSING FROM BADGERV9
+==============================================
+
+*Node
+
+*Element, Type=C3D10, Elset=upperanalog9
+
+*Element, Type=C3D10, Elset=upperanalog8
+
+*Element, Type=C3D10, Elset=upperanalog7
+
+*Element, Type=C3D10, Elset=upperanalog5
+
+*Element, Type=C3D10, Elset=upperanalog6
+
+*Element, Type=C3D10, Elset=upperanalog4
+
+*Element, Type=C3D10, Elset=loweranalog3
+
+*Element, Type=C3D10, Elset=loweranalog2
+
+*Element, Type=C3D10, Elset=loweranalog1
+
+*Element, Type=C3D10, Elset=loweranalog0
+
+*Element, Type=C3D4, Elset=lower_prosthesis
+
+*Element, Type=C3D4, Elset=upper_prosthesis
+
+*Nset, Nset=Internal-1_threads0
+
+*Nset, Nset=Internal-1_shankbottom0
+
+*Nset, Nset=Internal-1_headinterface0
+
+*Nset, Nset=Internal-1_headtop0
+
+*Nset, Nset=Internal-1_shankcontact0
+
+*Nset, Nset=Internal-1_headcontact0
+
+*Nset, Nset=Internal-1_shankbottom1
+
+*Nset, Nset=Internal-1_threads1
+
+*Nset, Nset=Internal-1_shankcontact1
+
+*Nset, Nset=Internal-1_headtop1
+
+*Nset, Nset=Internal-1_headinterface1
+
+*Nset, Nset=Internal-1_headcontact1
+
+*Nset, Nset=Internal-1_shankbottom2
+
+*Nset, Nset=Internal-1_threads2
+
+*Nset, Nset=Internal-1_shankcontact2
+
+*Nset, Nset=Internal-1_headtop2
+
+*Nset, Nset=Internal-1_headinterface2
+
+*Nset, Nset=Internal-1_headcontact2
+
+*Nset, Nset=Internal-1_shankbottom3
+
+*Nset, Nset=Internal-1_threads3
+
+*Nset, Nset=Internal-1_shankcontact3
+
+*Nset, Nset=Internal-1_headtop3
+
+*Nset, Nset=Internal-1_headinterface3
+
+*Nset, Nset=Internal-1_headcontact3
+
+*Nset, Nset=Internal-1_threads4
+
+*Nset, Nset=Internal-1_shankbottom4
+
+*Nset, Nset=Internal-1_headinterface4
+
+*Nset, Nset=Internal-1_headtop4
+
+*Nset, Nset=Internal-1_shankcontact4
+
+*Nset, Nset=Internal-1_headcontact4
+
+*Nset, Nset=Internal-1_threads5
+
+*Nset, Nset=Internal-1_shankbottom5
+
+*Nset, Nset=Internal-1_headinterface5
+
+*Nset, Nset=Internal-1_headtop5
+
+*Nset, Nset=Internal-1_shankcontact5
+
+*Nset, Nset=Internal-1_headcontact5
+
+*Nset, Nset=Internal-1_threads6
+
+*Nset, Nset=Internal-1_shankbottom6
+
+*Nset, Nset=Internal-1_headtop6
+
+*Nset, Nset=Internal-1_headinterface6
+
+*Nset, Nset=Internal-1_shankcontact6
+
+*Nset, Nset=Internal-1_headcontact6
+
+*Nset, Nset=Internal-1_shankbottom7
+
+*Nset, Nset=Internal-1_threads7
+
+*Nset, Nset=Internal-1_headinterface7
+
+*Nset, Nset=Internal-1_headtop7
+
+*Nset, Nset=Internal-1_shankcontact7
+
+*Nset, Nset=Internal-1_headcontact7
+
+*Nset, Nset=Internal-1_shankbottom8
+
+*Nset, Nset=Internal-1_threads8
+
+*Nset, Nset=Internal-1_headinterface8
+
+*Nset, Nset=Internal-1_headtop8
+
+*Nset, Nset=Internal-1_shaftcontact8
+
+*Nset, Nset=Internal-1_headcontact8
+
+*Nset, Nset=Internal-1_shankbottom9
+
+*Nset, Nset=Internal-1_threads9
+
+*Nset, Nset=Internal-1_headinterface9
+
+*Nset, Nset=Internal-1_headtop9
+
+*Nset, Nset=Internal-1_shankcontact9
+
+*Nset, Nset=Internal-1_headcontact9
+
+*Nset, Nset=Internal-1_analogmount0
+
+*Nset, Nset=Internal-1_analogthread0
+
+*Nset, Nset=Internal-1_analogbase0
+
+*Nset, Nset=Internal-1_analogmount1
+
+*Nset, Nset=Internal-1_analogthread1
+
+*Nset, Nset=Internal-1_analogbase1
+
+*Nset, Nset=Internal-1_analogmount2
+
+*Nset, Nset=Internal-1_analogthread2
+
+*Nset, Nset=Internal-1_analogbase2
+
+*Nset, Nset=Internal-1_analogmount3
+
+*Nset, Nset=Internal-1_analogthread3
+
+*Nset, Nset=Internal-1_analogbase3
+
+*Nset, Nset=Internal-1_analogmount4
+
+*Nset, Nset=Internal-1_analogthread4
+
+*Nset, Nset=Internal-1_analogbase4
+
+*Nset, Nset=Internal-1_analogmount6
+
+*Nset, Nset=Internal-1_analogthread6
+
+*Nset, Nset=Internal-1_analogbase6
+
+*Nset, Nset=Internal-1_analogmount5
+
+*Nset, Nset=Internal-1_analogthread5
+
+*Nset, Nset=Internal-1_analogbase5
+
+*Nset, Nset=Internal-1_analogmount7
+
+*Nset, Nset=Internal-1_analogthread7
+
+*Nset, Nset=Internal-1_analogbase7
+
+*Nset, Nset=Internal-1_analogmount8
+
+*Nset, Nset=Internal-1_analogthread8
+
+*Nset, Nset=Internal-1_analogbase8
+
+*Nset, Nset=Internal-1_analogmount9
+
+*Nset, Nset=Internal-1_analogthread9
+
+*Nset, Nset=Internal-1_analogbase9
+
+*Nset, Nset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog2_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog0_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog7_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog4_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog8_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog3_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog1_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog9_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog6_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog5_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface9_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface8_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface7_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface6_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface5_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface4_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface1_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface2_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface0_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface3_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_lower_prosthesis_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_lower_prosthesis_Slave
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upperarch_to_lowerarch_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upperarch_to_lowerarch_Slave
+
+*Nset, Nset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog2_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog0_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog7_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog4_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog8_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog3_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog1_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog9_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog5_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog6_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead8_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead3_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead6_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead0_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead2_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead1_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead7_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead9_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead5_Master
+
+*Nset, Nset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead4_Master
+
+*Nset, Nset=Internal_Selection-1_MPC_Bottom
+
+*Nset, Nset=Internal_Selection-1_MPC_Top
+
+*Nset, Nset=Ref_Bottom_ref_2405961
+
+*Nset, Nset=Ref_Bottom_rot_2405962
+
+*Nset, Nset=Ref_Top_ref_2405981
+
+*Nset, Nset=Ref_Top_rot_2405982
+
+*Elset, Elset=Internal-1_threads0_S3
+
+*Elset, Elset=Internal-1_threads0_S2
+
+*Elset, Elset=Internal-1_threads0_S4
+
+*Elset, Elset=Internal-1_threads0_S1
+
+*Elset, Elset=Internal-1_shankbottom0_S3
+
+*Elset, Elset=Internal-1_shankbottom0_S2
+
+*Elset, Elset=Internal-1_shankbottom0_S1
+
+*Elset, Elset=Internal-1_shankbottom0_S4
+
+*Elset, Elset=Internal-1_headinterface0_S2
+
+*Elset, Elset=Internal-1_headinterface0_S4
+
+*Elset, Elset=Internal-1_headinterface0_S3
+
+*Elset, Elset=Internal-1_headinterface0_S1
+
+*Elset, Elset=Internal-1_headtop0_S2
+
+*Elset, Elset=Internal-1_headtop0_S3
+
+*Elset, Elset=Internal-1_headtop0_S1
+
+*Elset, Elset=Internal-1_headtop0_S4
+
+*Elset, Elset=Internal-1_shankcontact0_S2
+
+*Elset, Elset=Internal-1_shankcontact0_S3
+
+*Elset, Elset=Internal-1_shankcontact0_S1
+
+*Elset, Elset=Internal-1_shankcontact0_S4
+
+*Elset, Elset=Internal-1_headcontact0_S2
+
+*Elset, Elset=Internal-1_shankbottom1_S4
+
+*Elset, Elset=Internal-1_shankbottom1_S1
+
+*Elset, Elset=Internal-1_shankbottom1_S2
+
+*Elset, Elset=Internal-1_shankbottom1_S3
+
+*Elset, Elset=Internal-1_threads1_S1
+
+*Elset, Elset=Internal-1_threads1_S3
+
+*Elset, Elset=Internal-1_threads1_S2
+
+*Elset, Elset=Internal-1_threads1_S4
+
+*Elset, Elset=Internal-1_shankcontact1_S3
+
+*Elset, Elset=Internal-1_shankcontact1_S2
+
+*Elset, Elset=Internal-1_shankcontact1_S4
+
+*Elset, Elset=Internal-1_shankcontact1_S1
+
+*Elset, Elset=Internal-1_headtop1_S1
+
+*Elset, Elset=Internal-1_headtop1_S4
+
+*Elset, Elset=Internal-1_headtop1_S3
+
+*Elset, Elset=Internal-1_headtop1_S2
+
+*Elset, Elset=Internal-1_headinterface1_S2
+
+*Elset, Elset=Internal-1_headinterface1_S3
+
+*Elset, Elset=Internal-1_headinterface1_S1
+
+*Elset, Elset=Internal-1_headinterface1_S4
+
+*Elset, Elset=Internal-1_headcontact1_S2
+
+*Elset, Elset=Internal-1_shankbottom2_S3
+
+*Elset, Elset=Internal-1_shankbottom2_S1
+
+*Elset, Elset=Internal-1_shankbottom2_S4
+
+*Elset, Elset=Internal-1_shankbottom2_S2
+
+*Elset, Elset=Internal-1_threads2_S2
+
+*Elset, Elset=Internal-1_threads2_S4
+
+*Elset, Elset=Internal-1_threads2_S3
+
+*Elset, Elset=Internal-1_threads2_S1
+
+*Elset, Elset=Internal-1_shankcontact2_S3
+
+*Elset, Elset=Internal-1_shankcontact2_S4
+
+*Elset, Elset=Internal-1_shankcontact2_S2
+
+*Elset, Elset=Internal-1_shankcontact2_S1
+
+*Elset, Elset=Internal-1_headtop2_S1
+
+*Elset, Elset=Internal-1_headtop2_S2
+
+*Elset, Elset=Internal-1_headtop2_S3
+
+*Elset, Elset=Internal-1_headtop2_S4
+
+*Elset, Elset=Internal-1_headinterface2_S1
+
+*Elset, Elset=Internal-1_headinterface2_S2
+
+*Elset, Elset=Internal-1_headinterface2_S3
+
+*Elset, Elset=Internal-1_headinterface2_S4
+
+*Elset, Elset=Internal-1_headcontact2_S2
+
+*Elset, Elset=Internal-1_shankbottom3_S1
+
+*Elset, Elset=Internal-1_shankbottom3_S3
+
+*Elset, Elset=Internal-1_shankbottom3_S4
+
+*Elset, Elset=Internal-1_shankbottom3_S2
+
+*Elset, Elset=Internal-1_threads3_S4
+
+*Elset, Elset=Internal-1_threads3_S3
+
+*Elset, Elset=Internal-1_threads3_S1
+
+*Elset, Elset=Internal-1_threads3_S2
+
+*Elset, Elset=Internal-1_shankcontact3_S4
+
+*Elset, Elset=Internal-1_shankcontact3_S3
+
+*Elset, Elset=Internal-1_shankcontact3_S2
+
+*Elset, Elset=Internal-1_shankcontact3_S1
+
+*Elset, Elset=Internal-1_headtop3_S3
+
+*Elset, Elset=Internal-1_headtop3_S1
+
+*Elset, Elset=Internal-1_headtop3_S4
+
+*Elset, Elset=Internal-1_headtop3_S2
+
+*Elset, Elset=Internal-1_headinterface3_S4
+
+*Elset, Elset=Internal-1_headinterface3_S2
+
+*Elset, Elset=Internal-1_headinterface3_S1
+
+*Elset, Elset=Internal-1_headinterface3_S3
+
+*Elset, Elset=Internal-1_headcontact3_S2
+
+*Elset, Elset=Internal-1_threads4_S3
+
+*Elset, Elset=Internal-1_threads4_S4
+
+*Elset, Elset=Internal-1_threads4_S2
+
+*Elset, Elset=Internal-1_threads4_S1
+
+*Elset, Elset=Internal-1_shankbottom4_S1
+
+*Elset, Elset=Internal-1_shankbottom4_S3
+
+*Elset, Elset=Internal-1_shankbottom4_S4
+
+*Elset, Elset=Internal-1_shankbottom4_S2
+
+*Elset, Elset=Internal-1_headinterface4_S1
+
+*Elset, Elset=Internal-1_headinterface4_S4
+
+*Elset, Elset=Internal-1_headinterface4_S2
+
+*Elset, Elset=Internal-1_headinterface4_S3
+
+*Elset, Elset=Internal-1_headtop4_S1
+
+*Elset, Elset=Internal-1_headtop4_S2
+
+*Elset, Elset=Internal-1_headtop4_S3
+
+*Elset, Elset=Internal-1_headtop4_S4
+
+*Elset, Elset=Internal-1_shankcontact4_S1
+
+*Elset, Elset=Internal-1_shankcontact4_S4
+
+*Elset, Elset=Internal-1_shankcontact4_S2
+
+*Elset, Elset=Internal-1_shankcontact4_S3
+
+*Elset, Elset=Internal-1_headcontact4_S2
+
+*Elset, Elset=Internal-1_threads5_S4
+
+*Elset, Elset=Internal-1_threads5_S2
+
+*Elset, Elset=Internal-1_threads5_S3
+
+*Elset, Elset=Internal-1_threads5_S1
+
+*Elset, Elset=Internal-1_shankbottom5_S4
+
+*Elset, Elset=Internal-1_shankbottom5_S3
+
+*Elset, Elset=Internal-1_shankbottom5_S2
+
+*Elset, Elset=Internal-1_shankbottom5_S1
+
+*Elset, Elset=Internal-1_headinterface5_S3
+
+*Elset, Elset=Internal-1_headinterface5_S4
+
+*Elset, Elset=Internal-1_headinterface5_S2
+
+*Elset, Elset=Internal-1_headinterface5_S1
+
+*Elset, Elset=Internal-1_headtop5_S4
+
+*Elset, Elset=Internal-1_headtop5_S1
+
+*Elset, Elset=Internal-1_headtop5_S3
+
+*Elset, Elset=Internal-1_headtop5_S2
+
+*Elset, Elset=Internal-1_shankcontact5_S4
+
+*Elset, Elset=Internal-1_shankcontact5_S3
+
+*Elset, Elset=Internal-1_shankcontact5_S2
+
+*Elset, Elset=Internal-1_shankcontact5_S1
+
+*Elset, Elset=Internal-1_headcontact5_S2
+
+*Elset, Elset=Internal-1_threads6_S3
+
+*Elset, Elset=Internal-1_threads6_S1
+
+*Elset, Elset=Internal-1_threads6_S2
+
+*Elset, Elset=Internal-1_threads6_S4
+
+*Elset, Elset=Internal-1_shankbottom6_S1
+
+*Elset, Elset=Internal-1_shankbottom6_S4
+
+*Elset, Elset=Internal-1_shankbottom6_S2
+
+*Elset, Elset=Internal-1_shankbottom6_S3
+
+*Elset, Elset=Internal-1_headtop6_S4
+
+*Elset, Elset=Internal-1_headtop6_S1
+
+*Elset, Elset=Internal-1_headtop6_S3
+
+*Elset, Elset=Internal-1_headtop6_S2
+
+*Elset, Elset=Internal-1_headinterface6_S4
+
+*Elset, Elset=Internal-1_headinterface6_S3
+
+*Elset, Elset=Internal-1_headinterface6_S1
+
+*Elset, Elset=Internal-1_headinterface6_S2
+
+*Elset, Elset=Internal-1_shankcontact6_S4
+
+*Elset, Elset=Internal-1_shankcontact6_S3
+
+*Elset, Elset=Internal-1_shankcontact6_S2
+
+*Elset, Elset=Internal-1_shankcontact6_S1
+
+*Elset, Elset=Internal-1_headcontact6_S2
+
+*Elset, Elset=Internal-1_shankbottom7_S1
+
+*Elset, Elset=Internal-1_shankbottom7_S4
+
+*Elset, Elset=Internal-1_shankbottom7_S2
+
+*Elset, Elset=Internal-1_shankbottom7_S3
+
+*Elset, Elset=Internal-1_threads7_S4
+
+*Elset, Elset=Internal-1_threads7_S3
+
+*Elset, Elset=Internal-1_threads7_S1
+
+*Elset, Elset=Internal-1_threads7_S2
+
+*Elset, Elset=Internal-1_headinterface7_S4
+
+*Elset, Elset=Internal-1_headinterface7_S3
+
+*Elset, Elset=Internal-1_headinterface7_S2
+
+*Elset, Elset=Internal-1_headinterface7_S1
+
+*Elset, Elset=Internal-1_headtop7_S2
+
+*Elset, Elset=Internal-1_headtop7_S3
+
+*Elset, Elset=Internal-1_headtop7_S4
+
+*Elset, Elset=Internal-1_headtop7_S1
+
+*Elset, Elset=Internal-1_shankcontact7_S4
+
+*Elset, Elset=Internal-1_shankcontact7_S2
+
+*Elset, Elset=Internal-1_shankcontact7_S3
+
+*Elset, Elset=Internal-1_shankcontact7_S1
+
+*Elset, Elset=Internal-1_headcontact7_S2
+
+*Elset, Elset=Internal-1_shankbottom8_S1
+
+*Elset, Elset=Internal-1_shankbottom8_S4
+
+*Elset, Elset=Internal-1_shankbottom8_S3
+
+*Elset, Elset=Internal-1_shankbottom8_S2
+
+*Elset, Elset=Internal-1_threads8_S2
+
+*Elset, Elset=Internal-1_threads8_S3
+
+*Elset, Elset=Internal-1_threads8_S4
+
+*Elset, Elset=Internal-1_threads8_S1
+
+*Elset, Elset=Internal-1_headinterface8_S1
+
+*Elset, Elset=Internal-1_headinterface8_S3
+
+*Elset, Elset=Internal-1_headinterface8_S2
+
+*Elset, Elset=Internal-1_headinterface8_S4
+
+*Elset, Elset=Internal-1_headtop8_S4
+
+*Elset, Elset=Internal-1_headtop8_S2
+
+*Elset, Elset=Internal-1_headtop8_S3
+
+*Elset, Elset=Internal-1_headtop8_S1
+
+*Elset, Elset=Internal-1_shaftcontact8_S1
+
+*Elset, Elset=Internal-1_shaftcontact8_S2
+
+*Elset, Elset=Internal-1_shaftcontact8_S4
+
+*Elset, Elset=Internal-1_shaftcontact8_S3
+
+*Elset, Elset=Internal-1_headcontact8_S2
+
+*Elset, Elset=Internal-1_shankbottom9_S2
+
+*Elset, Elset=Internal-1_shankbottom9_S3
+
+*Elset, Elset=Internal-1_shankbottom9_S4
+
+*Elset, Elset=Internal-1_shankbottom9_S1
+
+*Elset, Elset=Internal-1_threads9_S1
+
+*Elset, Elset=Internal-1_threads9_S4
+
+*Elset, Elset=Internal-1_threads9_S3
+
+*Elset, Elset=Internal-1_threads9_S2
+
+*Elset, Elset=Internal-1_headinterface9_S3
+
+*Elset, Elset=Internal-1_headinterface9_S4
+
+*Elset, Elset=Internal-1_headinterface9_S1
+
+*Elset, Elset=Internal-1_headinterface9_S2
+
+*Elset, Elset=Internal-1_headtop9_S2
+
+*Elset, Elset=Internal-1_headtop9_S1
+
+*Elset, Elset=Internal-1_headtop9_S3
+
+*Elset, Elset=Internal-1_headtop9_S4
+
+*Elset, Elset=Internal-1_shankcontact9_S2
+
+*Elset, Elset=Internal-1_shankcontact9_S3
+
+*Elset, Elset=Internal-1_shankcontact9_S4
+
+*Elset, Elset=Internal-1_shankcontact9_S1
+
+*Elset, Elset=Internal-1_headcontact9_S2
+
+*Elset, Elset=Internal-1_analogmount0_S3
+
+*Elset, Elset=Internal-1_analogmount0_S4
+
+*Elset, Elset=Internal-1_analogmount0_S1
+
+*Elset, Elset=Internal-1_analogmount0_S2
+
+*Elset, Elset=Internal-1_analogthread0_S3
+
+*Elset, Elset=Internal-1_analogthread0_S4
+
+*Elset, Elset=Internal-1_analogthread0_S1
+
+*Elset, Elset=Internal-1_analogthread0_S2
+
+*Elset, Elset=Internal-1_analogbase0_S2
+
+*Elset, Elset=Internal-1_analogbase0_S4
+
+*Elset, Elset=Internal-1_analogbase0_S3
+
+*Elset, Elset=Internal-1_analogbase0_S1
+
+*Elset, Elset=Internal-1_analogmount1_S4
+
+*Elset, Elset=Internal-1_analogmount1_S1
+
+*Elset, Elset=Internal-1_analogmount1_S2
+
+*Elset, Elset=Internal-1_analogmount1_S3
+
+*Elset, Elset=Internal-1_analogthread1_S2
+
+*Elset, Elset=Internal-1_analogthread1_S4
+
+*Elset, Elset=Internal-1_analogthread1_S3
+
+*Elset, Elset=Internal-1_analogthread1_S1
+
+*Elset, Elset=Internal-1_analogbase1_S4
+
+*Elset, Elset=Internal-1_analogbase1_S2
+
+*Elset, Elset=Internal-1_analogbase1_S1
+
+*Elset, Elset=Internal-1_analogbase1_S3
+
+*Elset, Elset=Internal-1_analogmount2_S1
+
+*Elset, Elset=Internal-1_analogmount2_S3
+
+*Elset, Elset=Internal-1_analogmount2_S4
+
+*Elset, Elset=Internal-1_analogmount2_S2
+
+*Elset, Elset=Internal-1_analogthread2_S3
+
+*Elset, Elset=Internal-1_analogthread2_S4
+
+*Elset, Elset=Internal-1_analogthread2_S1
+
+*Elset, Elset=Internal-1_analogthread2_S2
+
+*Elset, Elset=Internal-1_analogbase2_S4
+
+*Elset, Elset=Internal-1_analogbase2_S1
+
+*Elset, Elset=Internal-1_analogbase2_S2
+
+*Elset, Elset=Internal-1_analogbase2_S3
+
+*Elset, Elset=Internal-1_analogmount3_S4
+
+*Elset, Elset=Internal-1_analogmount3_S2
+
+*Elset, Elset=Internal-1_analogmount3_S1
+
+*Elset, Elset=Internal-1_analogmount3_S3
+
+*Elset, Elset=Internal-1_analogthread3_S4
+
+*Elset, Elset=Internal-1_analogthread3_S2
+
+*Elset, Elset=Internal-1_analogthread3_S1
+
+*Elset, Elset=Internal-1_analogthread3_S3
+
+*Elset, Elset=Internal-1_analogbase3_S1
+
+*Elset, Elset=Internal-1_analogbase3_S4
+
+*Elset, Elset=Internal-1_analogbase3_S2
+
+*Elset, Elset=Internal-1_analogbase3_S3
+
+*Elset, Elset=Internal-1_analogmount4_S3
+
+*Elset, Elset=Internal-1_analogmount4_S1
+
+*Elset, Elset=Internal-1_analogmount4_S4
+
+*Elset, Elset=Internal-1_analogmount4_S2
+
+*Elset, Elset=Internal-1_analogthread4_S4
+
+*Elset, Elset=Internal-1_analogthread4_S1
+
+*Elset, Elset=Internal-1_analogthread4_S2
+
+*Elset, Elset=Internal-1_analogthread4_S3
+
+*Elset, Elset=Internal-1_analogbase4_S3
+
+*Elset, Elset=Internal-1_analogbase4_S4
+
+*Elset, Elset=Internal-1_analogbase4_S1
+
+*Elset, Elset=Internal-1_analogbase4_S2
+
+*Elset, Elset=Internal-1_analogmount6_S1
+
+*Elset, Elset=Internal-1_analogmount6_S4
+
+*Elset, Elset=Internal-1_analogmount6_S3
+
+*Elset, Elset=Internal-1_analogmount6_S2
+
+*Elset, Elset=Internal-1_analogthread6_S2
+
+*Elset, Elset=Internal-1_analogthread6_S1
+
+*Elset, Elset=Internal-1_analogthread6_S4
+
+*Elset, Elset=Internal-1_analogthread6_S3
+
+*Elset, Elset=Internal-1_analogbase6_S1
+
+*Elset, Elset=Internal-1_analogbase6_S4
+
+*Elset, Elset=Internal-1_analogbase6_S3
+
+*Elset, Elset=Internal-1_analogbase6_S2
+
+*Elset, Elset=Internal-1_analogmount5_S4
+
+*Elset, Elset=Internal-1_analogmount5_S3
+
+*Elset, Elset=Internal-1_analogmount5_S1
+
+*Elset, Elset=Internal-1_analogmount5_S2
+
+*Elset, Elset=Internal-1_analogthread5_S3
+
+*Elset, Elset=Internal-1_analogthread5_S1
+
+*Elset, Elset=Internal-1_analogthread5_S4
+
+*Elset, Elset=Internal-1_analogthread5_S2
+
+*Elset, Elset=Internal-1_analogbase5_S3
+
+*Elset, Elset=Internal-1_analogbase5_S2
+
+*Elset, Elset=Internal-1_analogbase5_S1
+
+*Elset, Elset=Internal-1_analogbase5_S4
+
+*Elset, Elset=Internal-1_analogmount7_S1
+
+*Elset, Elset=Internal-1_analogmount7_S4
+
+*Elset, Elset=Internal-1_analogmount7_S2
+
+*Elset, Elset=Internal-1_analogmount7_S3
+
+*Elset, Elset=Internal-1_analogthread7_S3
+
+*Elset, Elset=Internal-1_analogthread7_S4
+
+*Elset, Elset=Internal-1_analogthread7_S1
+
+*Elset, Elset=Internal-1_analogthread7_S2
+
+*Elset, Elset=Internal-1_analogbase7_S4
+
+*Elset, Elset=Internal-1_analogbase7_S2
+
+*Elset, Elset=Internal-1_analogbase7_S3
+
+*Elset, Elset=Internal-1_analogbase7_S1
+
+*Elset, Elset=Internal-1_analogmount8_S4
+
+*Elset, Elset=Internal-1_analogmount8_S1
+
+*Elset, Elset=Internal-1_analogmount8_S3
+
+*Elset, Elset=Internal-1_analogmount8_S2
+
+*Elset, Elset=Internal-1_analogthread8_S4
+
+*Elset, Elset=Internal-1_analogthread8_S2
+
+*Elset, Elset=Internal-1_analogthread8_S1
+
+*Elset, Elset=Internal-1_analogthread8_S3
+
+*Elset, Elset=Internal-1_analogbase8_S3
+
+*Elset, Elset=Internal-1_analogbase8_S2
+
+*Elset, Elset=Internal-1_analogbase8_S4
+
+*Elset, Elset=Internal-1_analogbase8_S1
+
+*Elset, Elset=Internal-1_analogmount9_S3
+
+*Elset, Elset=Internal-1_analogmount9_S4
+
+*Elset, Elset=Internal-1_analogmount9_S1
+
+*Elset, Elset=Internal-1_analogmount9_S2
+
+*Elset, Elset=Internal-1_analogthread9_S3
+
+*Elset, Elset=Internal-1_analogthread9_S4
+
+*Elset, Elset=Internal-1_analogthread9_S2
+
+*Elset, Elset=Internal-1_analogthread9_S1
+
+*Elset, Elset=Internal-1_analogbase9_S3
+
+*Elset, Elset=Internal-1_analogbase9_S1
+
+*Elset, Elset=Internal-1_analogbase9_S4
+
+*Elset, Elset=Internal-1_analogbase9_S2
+
+*Elset, Elset=Volume0
+
+*Elset, Elset=Volume0_Im-1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog2_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog2_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog2_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog2_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog0_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog0_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog0_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog0_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog7_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog7_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog7_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog7_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog4_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog4_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog4_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog4_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog8_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog8_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog8_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog8_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog3_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog3_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog3_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog3_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog1_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog1_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog1_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_loweranalog1_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog9_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog9_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog9_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog9_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog6_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog6_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog6_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog6_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog5_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog5_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog5_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_upperanalog5_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface9_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface9_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface9_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface9_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface8_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface8_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface8_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface8_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface7_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface7_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface7_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface7_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface6_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface6_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface6_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface6_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface5_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface5_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface5_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface5_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface4_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface4_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface4_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_uppersurface_to_headinterface4_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface1_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface1_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface1_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface1_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface2_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface2_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface2_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface2_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface0_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface0_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface0_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface0_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface3_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface3_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface3_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lowersurface_to_headinterface3_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_lower_prosthesis_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_lower_prosthesis_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_lower_prosthesis_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_lower_prosthesis_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_lower_prosthesis_Slave_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_lower_prosthesis_Slave_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_lower_prosthesis_Slave_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_lower_prosthesis_Slave_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upperarch_to_lowerarch_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upperarch_to_lowerarch_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upperarch_to_lowerarch_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upperarch_to_lowerarch_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upperarch_to_lowerarch_Slave_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upperarch_to_lowerarch_Slave_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upperarch_to_lowerarch_Slave_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upperarch_to_lowerarch_Slave_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog2_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog2_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog2_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog2_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog0_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog0_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog0_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog0_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog7_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog7_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog7_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog7_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog4_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog4_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog4_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog4_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog8_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog8_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog8_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog8_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog3_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog3_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog3_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog3_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog1_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog1_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog1_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-2_lower_prosthesis_to_loweranalog1_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog9_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog9_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog9_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog9_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog5_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog5_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog5_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog5_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog6_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog6_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog6_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-2_upper_prosthesis_to_upperanalog6_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead8_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead8_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead8_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead8_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead3_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead3_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead3_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead3_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead6_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead6_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead6_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead6_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead0_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead0_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead0_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead0_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead2_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead2_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead2_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead2_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead1_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead1_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead1_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_lower_prosthesis_to_screwhead1_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead7_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead7_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead7_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead7_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead9_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead9_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead9_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead9_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead5_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead5_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead5_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead5_Master_S2
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead4_Master_S4
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead4_Master_S1
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead4_Master_S3
+
+*Elset, Elset=Internal-1_Internal_Selection-1_upper_prosthesis_to_screwhead4_Master_S2
+
+*Elset, Elset=Internal_Selection-1_prosthetic
+
+*Elset, Elset=Internal_Selection-1_ti
+
+*Surface, Name=shankbottom0, Type=Element
+
+*Surface, Name=headtop0, Type=Element
+
+*Surface, Name=shankbottom1, Type=Element
+
+*Surface, Name=headtop1, Type=Element
+
+*Surface, Name=shankbottom2, Type=Element
+
+*Surface, Name=headtop2, Type=Element
+
+*Surface, Name=shankbottom3, Type=Element
+
+*Surface, Name=headtop3, Type=Element
+
+*Surface, Name=shankbottom4, Type=Element
+
+*Surface, Name=headtop4, Type=Element
+
+*Surface, Name=shankbottom5, Type=Element
+
+*Surface, Name=headtop5, Type=Element
+
+*Surface, Name=shankbottom6, Type=Element
+
+*Surface, Name=headtop6, Type=Element
+
+*Surface, Name=shankbottom7, Type=Element
+
+*Surface, Name=headtop7, Type=Element
+
+*Surface, Name=shankbottom8, Type=Element
+
+*Surface, Name=headtop8, Type=Element
+
+*Surface, Name=shaftcontact8, Type=Element
+
+*Surface, Name=shankbottom9, Type=Element
+
+*Surface, Name=headtop9, Type=Element
+
+*Surface, Name=analogmount0, Type=Element
+
+*Surface, Name=analogthread0, Type=Element
+
+*Surface, Name=analogbase0, Type=Element
+
+*Surface, Name=analogmount1, Type=Element
+
+*Surface, Name=analogthread1, Type=Element
+
+*Surface, Name=analogbase1, Type=Element
+
+*Surface, Name=analogmount2, Type=Element
+
+*Surface, Name=analogthread2, Type=Element
+
+*Surface, Name=analogbase2, Type=Element
+
+*Surface, Name=analogmount3, Type=Element
+
+*Surface, Name=analogthread3, Type=Element
+
+*Surface, Name=analogbase3, Type=Element
+
+*Surface, Name=analogmount4, Type=Element
+
+*Surface, Name=analogthread4, Type=Element
+
+*Surface, Name=analogbase4, Type=Element
+
+*Surface, Name=analogmount6, Type=Element
+
+*Surface, Name=analogthread6, Type=Element
+
+*Surface, Name=analogbase6, Type=Element
+
+*Surface, Name=analogmount5, Type=Element
+
+*Surface, Name=analogthread5, Type=Element
+
+*Surface, Name=analogbase5, Type=Element
+
+*Surface, Name=analogmount7, Type=Element
+
+*Surface, Name=analogthread7, Type=Element
+
+*Surface, Name=analogbase7, Type=Element
+
+*Surface, Name=analogmount8, Type=Element
+
+*Surface, Name=analogthread8, Type=Element
+
+*Surface, Name=analogbase8, Type=Element
+
+*Surface, Name=analogmount9, Type=Element
+
+*Surface, Name=analogthread9, Type=Element
+
+*Surface, Name=analogbase9, Type=Element
+
+*Surface, Name=Internal_Selection-1_lower_prosthesis_to_loweranalog2_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_lower_prosthesis_to_loweranalog0_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_upperanalog7_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_upperanalog4_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_upperanalog8_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_lower_prosthesis_to_loweranalog3_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_lower_prosthesis_to_loweranalog1_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_upperanalog9_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_upperanalog6_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_upperanalog5_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_uppersurface_to_headinterface9_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_uppersurface_to_headinterface8_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_uppersurface_to_headinterface7_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_uppersurface_to_headinterface6_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_uppersurface_to_headinterface5_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_uppersurface_to_headinterface4_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_lowersurface_to_headinterface1_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_lowersurface_to_headinterface2_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_lowersurface_to_headinterface0_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_lowersurface_to_headinterface3_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_lower_prosthesis_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_lower_prosthesis_Slave, Type=Element
+
+*Surface, Name=Internal_Selection-1_upperarch_to_lowerarch_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upperarch_to_lowerarch_Slave, Type=Element
+
+*Surface, Name=Internal_Selection-2_lower_prosthesis_to_loweranalog2_Master, Type=Element
+
+*Surface, Name=Internal_Selection-2_lower_prosthesis_to_loweranalog0_Master, Type=Element
+
+*Surface, Name=Internal_Selection-2_upper_prosthesis_to_upperanalog7_Master, Type=Element
+
+*Surface, Name=Internal_Selection-2_upper_prosthesis_to_upperanalog4_Master, Type=Element
+
+*Surface, Name=Internal_Selection-2_upper_prosthesis_to_upperanalog8_Master, Type=Element
+
+*Surface, Name=Internal_Selection-2_lower_prosthesis_to_loweranalog3_Master, Type=Element
+
+*Surface, Name=Internal_Selection-2_lower_prosthesis_to_loweranalog1_Master, Type=Element
+
+*Surface, Name=Internal_Selection-2_upper_prosthesis_to_upperanalog9_Master, Type=Element
+
+*Surface, Name=Internal_Selection-2_upper_prosthesis_to_upperanalog5_Master, Type=Element
+
+*Surface, Name=Internal_Selection-2_upper_prosthesis_to_upperanalog6_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_screwhead8_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_lower_prosthesis_to_screwhead3_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_screwhead6_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_lower_prosthesis_to_screwhead0_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_lower_prosthesis_to_screwhead2_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_lower_prosthesis_to_screwhead1_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_screwhead7_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_screwhead9_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_screwhead5_Master, Type=Element
+
+*Surface, Name=Internal_Selection-1_upper_prosthesis_to_screwhead4_Master, Type=Element
+
+*Solid section, Elset=Internal_Selection-1_ti, Material=titanium
+
+*Solid section, Elset=Internal_Selection-1_prosthetic, Material=zirconia
+
+*Pre-tension section, Surface=headcontact0, Node=240601
+
+*Pre-tension section, Surface=headcontact1, Node=240602
+
+*Pre-tension section, Surface=headcontact2, Node=240603
+
+*Pre-tension section, Surface=headcontact3, Node=240604
+
+*Pre-tension section, Surface=headcontact4, Node=240605
+
+*Pre-tension section, Surface=headcontact5, Node=240606
+
+*Pre-tension section, Surface=headcontact6, Node=240607
+
+*Pre-tension section, Surface=headcontact7, Node=240608
+
+*Pre-tension section, Surface=headcontact8, Node=240609
+
+*Pre-tension section, Surface=headcontact9, Node=240610
+
+*Tie, Name=upperanalog9_to_screwshaft9, Position tolerance=0.22, Adjust=No
+
+*Tie, Name=upperanalog5_to_screwshaft5, Position tolerance=0.22, Adjust=No
+
+*Tie, Name=upperanalog7_to_screwshaft7, Position tolerance=0.22, Adjust=No
+
+*Tie, Name=upperanalog6_to_screwshaft6, Position tolerance=0.22, Adjust=No
+
+*Tie, Name=loweranalog0_to_screwshaft0, Position tolerance=0.22, Adjust=No
+
+*Tie, Name=loweranalog1_to_screwshaft1, Position tolerance=0.22, Adjust=No
+
+*Tie, Name=loweranalog3_to_screwshaft3, Position tolerance=0.22, Adjust=No
+
+*Tie, Name=upperanalog8_to_screwshaft8, Position tolerance=0.22, Adjust=No
+
+*Tie, Name=loweranalog2_to_screwshaft2, Position tolerance=0.22, Adjust=No
+
+*Tie, Name=upperanalog4_to_screwshaft4, Position tolerance=0.22, Adjust=No
+
+*Rigid body, Nset=Internal_Selection-1_MPC_Bottom, Ref node=240597, Rot node=240598
+
+*Rigid body, Nset=Internal_Selection-1_MPC_Top, Ref node=240599, Rot node=240600
+
+*Surface interaction, Name=Surface_Interaction-1
+
+*Surface behavior, Pressure-overclosure=Linear
+
+*Friction
+
+*Step, Nlgeom, Inc=100
+
+*Static, Solver=Pardiso
+
+*Output, Frequency=1
+
+*Boundary, Fixed
+
